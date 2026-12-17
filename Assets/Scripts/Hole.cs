@@ -11,6 +11,7 @@ public class Hole : MonoBehaviour
     [SerializeField] LayerMask swallowableMask;
     [SerializeField] Transform holeVisual;          
     [SerializeField] TopDownCamera cam;
+    [SerializeField] private VirtualJoystick joystick;
     readonly Collider[] buffer = new Collider[64];
     int fallingLayer;
     float radius, targetRadius, xp;
@@ -39,13 +40,13 @@ public class Hole : MonoBehaviour
 
     void ReadInput()
     {
-        if (Input.GetMouseButtonDown(0)) dragStart = Input.mousePosition;
-        if (Input.GetMouseButton(0))
-        {
-            Vector2 d = (Input.mousePosition - dragStart) / 100f;
-            inputDir = Vector2.ClampMagnitude(d, 1f);
-        }
-        else inputDir = Vector2.zero;
+        Vector2 d = joystick != null ? joystick.Direction : Vector2.zero;
+
+        if (d == Vector2.zero)
+            d = Vector2.ClampMagnitude(
+                new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical")), 1f);
+
+        inputDir = d;
     }
 
     void FixedUpdate()

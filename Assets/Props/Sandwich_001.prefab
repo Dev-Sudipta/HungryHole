@@ -125,5 +125,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdbac00586c6a124bbe9a7b5153c216b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Swallowable
-  xpValue: 1
+  xpValue: 2
   pullStrength: 12
