@@ -1,0 +1,79 @@
+using UnityEngine;
+
+using UnityEngine;
+
+public class Hole : MonoBehaviour
+{
+    [SerializeField] float startRadius = 1f;
+    [SerializeField] float moveSpeed = 6f;
+    [SerializeField] float xpPerGrowth = 5f;
+    [SerializeField] float growthPerLevel = 0.25f;
+    [SerializeField] LayerMask swallowableMask;
+    [SerializeField] Transform holeVisual;          
+    [SerializeField] TopDownCamera cam;
+
+    int fallingLayer;
+    float radius, targetRadius, xp;
+    Vector2 inputDir;
+    Vector3 dragStart;
+    public Vector2 MoveDir => inputDir;
+    public float Radius => radius;
+    void Awake()
+    {
+        fallingLayer = LayerMask.NameToLayer("Falling");
+        radius = targetRadius = startRadius;
+    }
+
+    void Update()
+    {
+        ReadInput();
+        transform.position += new Vector3(inputDir.x, 0, inputDir.y) * moveSpeed * Time.deltaTime;
+
+        radius = Mathf.Lerp(radius, targetRadius, Time.deltaTime * 4f);
+        if (holeVisual) holeVisual.localScale = new Vector3(radius * 2, 0.02f, radius * 2);
+        if (cam) cam.TargetZoom = radius / startRadius;
+
+        Shader.SetGlobalVector("_HolePos", transform.position);
+        Shader.SetGlobalFloat("_HoleRadius", radius);
+    }
+
+    void ReadInput()
+    {
+        if (Input.GetMouseButtonDown(0)) dragStart = Input.mousePosition;
+        if (Input.GetMouseButton(0))
+        {
+            Vector2 d = (Input.mousePosition - dragStart) / 100f;
+            inputDir = Vector2.ClampMagnitude(d, 1f);
+        }
+        else inputDir = Vector2.zero;
+    }
+
+    void FixedUpdate()
+    {
+        var hits = Physics.OverlapSphere(transform.position, radius, swallowableMask);
+        foreach (var h in hits)
+        {
+            if (!h.TryGetComponent<Swallowable>(out var s) || s.IsSwallowed) continue;
+            if (s.size > radius * 1.8f) continue;
+
+            Vector2 a = new Vector2(h.transform.position.x, h.transform.position.z);
+            Vector2 b = new Vector2(transform.position.x, transform.position.z);
+            if (Vector2.Distance(a, b) < radius * 0.8f)
+            {
+                h.gameObject.layer = fallingLayer;
+                s.Swallow(this);
+            }
+        }
+    }
+
+    public void AddXP(float amount)
+    {
+        xp += amount;
+        if (xp >= xpPerGrowth)
+        {
+            xp -= xpPerGrowth;
+            targetRadius += growthPerLevel;
+            xpPerGrowth *= 1.3f;
+        }
+    }
+}
