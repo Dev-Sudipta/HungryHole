@@ -5,6 +5,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: e4c2e0e3763ef62448784d92af930897, type: 3}
@@ -55,5 +56,60 @@ PrefabInstance:
       propertyPath: m_Name
       value: Egg_002
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e4c2e0e3763ef62448784d92af930897, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e4c2e0e3763ef62448784d92af930897, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2311100157466882122}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e4c2e0e3763ef62448784d92af930897, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1262987950608557388}
   m_SourcePrefab: {fileID: 100100000, guid: e4c2e0e3763ef62448784d92af930897, type: 3}
+--- !u!1 &1289367344265873643 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e4c2e0e3763ef62448784d92af930897, type: 3}
+  m_PrefabInstance: {fileID: 2100270710239393210}
+  m_PrefabAsset: {fileID: 0}
+--- !u!136 &2311100157466882122
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1289367344265873643}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.03125914
+  m_Height: 0.08363378
+  m_Direction: 1
+  m_Center: {x: 0.0000000018626451, y: -0.0001392886, z: -0.0000000018626451}
+--- !u!114 &1262987950608557388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1289367344265873643}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdbac00586c6a124bbe9a7b5153c216b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Swallowable
+  xpValue: 1
+  pullStrength: 12

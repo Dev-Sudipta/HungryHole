@@ -302,7 +302,6 @@ GameObject:
   m_Component:
   - component: {fileID: 7131756496935901938}
   - component: {fileID: 7582387448900497853}
-  - component: {fileID: 1203711123848539022}
   - component: {fileID: 2130461344329536739}
   m_Layer: 8
   m_Name: Building
@@ -354,33 +353,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.8820171, y: 2.7625387, z: 1}
   m_Center: {x: 0.9410088, y: 0.88126934, z: 0}
---- !u!54 &1203711123848539022
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2051564640644151932}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!114 &2130461344329536739
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -394,6 +366,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Swallowable
   xpValue: 1
+  pullStrength: 12
 --- !u!1 &5236435194510198307
 GameObject:
   m_ObjectHideFlags: 0

@@ -11,7 +11,7 @@ public class Hole : MonoBehaviour
     [SerializeField] LayerMask swallowableMask;
     [SerializeField] Transform holeVisual;          
     [SerializeField] TopDownCamera cam;
-
+    readonly Collider[] buffer = new Collider[64];
     int fallingLayer;
     float radius, targetRadius, xp;
     Vector2 inputDir;
@@ -50,9 +50,10 @@ public class Hole : MonoBehaviour
 
     void FixedUpdate()
     {
-        var hits = Physics.OverlapSphere(transform.position, radius, swallowableMask);
-        foreach (var h in hits)
+        int n = Physics.OverlapSphereNonAlloc(transform.position, radius, buffer, swallowableMask);
+        for (int i = 0; i < n; i++)
         {
+            var h = buffer[i];
             if (!h.TryGetComponent<Swallowable>(out var s) || s.IsSwallowed) continue;
             if (s.size > radius * 1.8f) continue;
 

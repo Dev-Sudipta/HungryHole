@@ -605,7 +605,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc897a03339136b4ea5d25434b0e8b43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hole
-  startRadius: 1
+  startRadius: 0.6
   moveSpeed: 6
   xpPerGrowth: 5
   growthPerLevel: 0.25
@@ -754,25 +754,99 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PropsSpawner
   props:
-  - prefab: {fileID: 7753112791968960248, guid: d5b2e56da17d09f4f896d1f6ea010430, type: 3}
+  - prefab: {fileID: 6998495300129361040, guid: f22e42c13950b41499b1c427844e8f2e, type: 3}
+    Count: 24
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 4
+    clusterRadius: 1.5
+  - prefab: {fileID: 5926762789768386775, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
     Count: 20
-  - prefab: {fileID: 3742892763689465281, guid: f9ad1cba8c6427440bfc19a704f97baf, type: 3}
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 7802657673976291457, guid: 422d50ab759b2984da51f0b2384dc4fc, type: 3}
+    Count: 30
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 684980232007776303, guid: ffdd9ce98f108ca4fb8b4cbf8cb383e7, type: 3}
+    Count: 30
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 3
+    clusterRadius: 1.5
+  - prefab: {fileID: 6936942613451413660, guid: 7ec066d859d587248823260133d982ee, type: 3}
+    Count: 30
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 6270551464480110140, guid: 838d398c1f8f40642810dd1723a9755d, type: 3}
+    Count: 40
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 828334971150611086, guid: 979cec6c5b28f5844bd1fad8e2e19c96, type: 3}
+    Count: 40
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 4
+    clusterRadius: 1.5
+  - prefab: {fileID: 4007667469557677227, guid: 23c2b8b3260ff8d4d8755833ed8b4891, type: 3}
+    Count: 40
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 3
+    clusterRadius: 1.5
+  - prefab: {fileID: 5937235655612232703, guid: 859b78fdebd5c0c42a62a104012f41c1, type: 3}
     Count: 20
-  - prefab: {fileID: 4118959610469485354, guid: 73b650e2e83265a49915960ddd14bf74, type: 3}
-    Count: 20
-  - prefab: {fileID: 2051564640644151932, guid: 2624555e7af9b1b4fa38674b76f6e251, type: 3}
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 4
+    clusterRadius: 1.5
+  - prefab: {fileID: 3808343180948403019, guid: ed42dababd733cf4e88fe42383aab1d7, type: 3}
+    Count: 25
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 5926762789768386775, guid: 7dae085052055e04fb2a583d8191a28b, type: 3}
+    Count: 25
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 2176325921702058319, guid: 82cc3854b29a9a4408ddbf52904f9810, type: 3}
+    Count: 25
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 2
+    clusterRadius: 1.5
+  - prefab: {fileID: 5377703952525443851, guid: 1146afa27f199754ea91290bd17f9158, type: 3}
     Count: 10
-  - prefab: {fileID: 5308712372564964160, guid: c0ca0bbad17bcbf44ba027a0aaf7ea0e, type: 3}
-    Count: 15
-  - prefab: {fileID: 6455835749860251223, guid: 2957533c77aad9147a9d9db947433391, type: 3}
-    Count: 20
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 5
+    clusterRadius: 1.5
+  - prefab: {fileID: 9172333150982916547, guid: 07608e1918e2526448c28e6811fd1865, type: 3}
+    Count: 10
+    spacing: 0.3
+    scaleRange: {x: 1, y: 1}
+    clusterSize: 5
+    clusterRadius: 1.5
   maxHalf: {x: 40, y: 40}
-  clearRadius: 2
+  edgeMargin: 3
+  startClearRadius: 4
   parent: {fileID: 1577478945}
   obstacleMask:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 256
   maxAttempts: 30
+  spawnPerFrame: 15
 --- !u!4 &1577478945
 Transform:
   m_ObjectHideFlags: 0

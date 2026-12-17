@@ -1,5 +1,5 @@
 using UnityEngine;
-[RequireComponent(typeof(Collider), typeof(Rigidbody))]
+[RequireComponent(typeof(Collider))]
 public class Swallowable : MonoBehaviour
 {
     [SerializeField] private float xpValue = 1f;
@@ -18,13 +18,14 @@ public class Swallowable : MonoBehaviour
     }
     private void Awake()
     {
-        rb = GetComponent<Rigidbody>();
+       // rb = GetComponent<Rigidbody>();
         col = GetComponent<Collider>();
-        rb.isKinematic = true;
+        //rb.isKinematic = true;
     }
     public void Swallow(Hole hole)
     {
         IsSwallowed = true;
+        rb = gameObject.AddComponent<Rigidbody>();
         rb.isKinematic = false;
         //rb.linearVelocity = Vector3.down * 10f;
         _hole = hole;

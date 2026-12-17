@@ -190,7 +190,6 @@ GameObject:
   m_Component:
   - component: {fileID: 6646441209063257306}
   - component: {fileID: 4598233103431842117}
-  - component: {fileID: -4574385213427958961}
   - component: {fileID: 2366226098700896539}
   m_Layer: 8
   m_Name: LampPost
@@ -239,33 +238,6 @@ CapsuleCollider:
   m_Height: 2
   m_Direction: 1
   m_Center: {x: 0.0001577884, y: 0, z: -0.00000011920929}
---- !u!54 &-4574385213427958961
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5308712372564964160}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!114 &2366226098700896539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -279,3 +251,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Swallowable
   xpValue: 1
+  pullStrength: 12
