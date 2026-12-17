@@ -26,7 +26,7 @@ public class Swallowable : MonoBehaviour
     {
         IsSwallowed = true;
         rb.isKinematic = false;
-        rb.linearVelocity = Vector3.down * 10f;
+        //rb.linearVelocity = Vector3.down * 10f;
         _hole = hole;
         hole.AddXP(xpValue);
         Destroy(gameObject, 3f);

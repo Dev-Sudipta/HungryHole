@@ -605,7 +605,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc897a03339136b4ea5d25434b0e8b43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Hole
-  startRadius: 0.5
+  startRadius: 1
   moveSpeed: 6
   xpPerGrowth: 5
   growthPerLevel: 0.25
