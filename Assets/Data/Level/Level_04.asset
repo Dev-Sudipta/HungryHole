@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37f307d672d7e604981c01b013ab7738, type: 3}
+  m_Name: Level_04
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelName: Level 4
+  timeLimit: 160
+  mapHalfSize: {x: 40, y: 40}
+  edgeMargin: 3
+  startClearRadius: 1
+  startRadius: 0.8
+  endRadius: 2.5
+  swallowsToReachEndRadius: 40
+  goals:
+  - anyCategory: 0
+    category: 4
+    amount: 70
+  props:
+  - config: {fileID: 11400000, guid: f1c78ed18248a7947a91f37d9089b7af, type: 2}
+    count: 5
+  - config: {fileID: 11400000, guid: a260d23e12e152e448c5bc563b31db94, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: b12fbad52c5d99b41838af8a0ca0b243, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: fcf9e87ce2c1321479de9db224b20062, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: fc22fec7ec3d80245bf0237db361d950, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: 7621bf356a3882345a9b98e496399a5f, type: 2}
+    count: 30
+  - config: {fileID: 11400000, guid: 4287ea5a7bdf7a54a8299dedc0e0208c, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: d656f8173097e9b489a54fc3267a7302, type: 2}
+    count: 10
+  - config: {fileID: 11400000, guid: 18681f0e83a884149a026061183d9a0a, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: 6f1105c741787444fa47c9b51754a2e8, type: 2}
+    count: 20
+  - config: {fileID: 11400000, guid: dbffc421d8183f54caeb29f776210cac, type: 2}
+    count: 10
+  - config: {fileID: 11400000, guid: b20a984b1fc00f141a09540b09605a11, type: 2}
+    count: 10
+  - config: {fileID: 11400000, guid: 6f1105c741787444fa47c9b51754a2e8, type: 2}
+    count: 20

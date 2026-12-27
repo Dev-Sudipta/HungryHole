@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ec8d027db874d949b109dc55d74a1fb, type: 3}
+  m_Name: GiftBox 1
+  m_EditorClassIdentifier: Assembly-CSharp::PropConfig
+  prefab: {fileID: 2419294443498228368, guid: 48f5e5e3f9e72464fa8f456982428244, type: 3}
+  category: 4
+  spacing: 0.5
+  scaleRange: {x: 1, y: 1}
+  clusterSize: 5
+  clusterRadius: 1.5
